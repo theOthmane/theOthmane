@@ -12,7 +12,7 @@ Hi — I'm BEN ATMANE OTHMANE, a software engineer and cybersecurity student. I 
 - Studying cybersecurity and improving hands-on pentesting skills
 - Building side projects in web development and automation
 
-## 💡 Skills (inferred — edit as needed)
+## 💡 Skills
 - Languages: Python, Java,JavaScript, Bash, SQL, NoSQL
 - Frameworks & Tools: Laravel, React, Docker, Git
 - Security: OWASP Top 10, vulnerability analysis, secure coding fundamentals
